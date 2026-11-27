@@ -50,6 +50,7 @@ Excel, Power Query, PostgreSQL, Python (NumPy, Pandas, Matplotlib, Seaborn), Pow
 ![Late by hour](charts/01_late_by_hour.png)
 ![Late by area](charts/02_late_by_area.png)
 ![Weather vs rush hour](charts/03_weather_vs_rush.png)
+![Weather vs rush hour](charts/04_distance_vs_delay.png)
 ![Promised vs actual](charts/05_promised_vs_actual.png)
 
 ## Dashboard
